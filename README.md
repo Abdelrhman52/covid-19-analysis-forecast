@@ -26,8 +26,7 @@ Welcome to my comprehensive project on COVID-19 data analysis and prediction! Th
 - [🤖 Machine Learning Models](#-machine-learning-models)
 - [📈 Results and Observations](#-results-and-observations)
 - [🌐 WHO COVID-19 Cases](#-who-covid-19-cases)
-- [⚙️ Usage Guide](#-usage-guide)
-- [☁️ Contact](#-contact)
+
 
 ---
 
